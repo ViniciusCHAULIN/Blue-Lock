@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Tektur", sans-serif;
+    text-align: center;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  padding: 15px;
+  width: 300px;
+  height: 500px;
+  margin-top: 50px;
+  transition: transform 0.3s ease;
+  
+}
+.card:hover {
+
+background-color: rgb(179, 178, 178);
+cursor: pointer;
+transform: scale(1.1);
+
+
+}
+
+.img{
+background-image: url(./src/img/why-do-you-think-barou-isnt-that-popular-in-japan-v0-8ehliuw8sfte1.webp);
+width: 200px;
+height: 200px;
+margin-left: 0px;
+border-radius: 20px;
+background-size: 99%;
+}
+.texto{
+  display: flex;
+
+}
